@@ -1,2 +1,6 @@
 # Puzzle inputs are personal: Advent of Code asks not to publish them
 inputs/
+
+# Python cache
+__pycache__/
+*.pyc
