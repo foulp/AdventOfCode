@@ -45,7 +45,7 @@ def search(reactions, stock=1e12):
 
 
 if __name__ == '__main__':
-	with open('../inputs/Day14_input.txt', 'r') as f:
+	with open('../inputs/Day14.txt', 'r') as f:
 		reactions = f.read().strip().split('\n')
 		reactions = dict(r.split(' => ')[::-1] for r in reactions)
 

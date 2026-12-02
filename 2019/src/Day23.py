@@ -42,7 +42,7 @@ class Computer:
 
 
 if __name__ == '__main__':
-    with open('../inputs/Day23_input.txt', 'r') as f:
+    with open('../inputs/Day23.txt', 'r') as f:
         program = list(map(int, f.read().split(',')))
 
     network = Network(50, program[:])

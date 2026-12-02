@@ -27,7 +27,7 @@ class EmergencyHullPainting:
 
 
 if __name__ == '__main__':
-	with open('../inputs/Day11_input.txt', 'r') as f:
+	with open('../inputs/Day11.txt', 'r') as f:
 		program = list(map(int, f.read().strip().split(',')))
 
 	print(f"The result of first star is {len(EmergencyHullPainting(program[:], 0).run())}")

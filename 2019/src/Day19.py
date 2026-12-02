@@ -2,7 +2,7 @@ from src.lib.intcode import Amplifier
 
 
 if __name__ == '__main__':
-    with open('../inputs/Day19_input.txt', 'r') as f:
+    with open('../inputs/Day19.txt', 'r') as f:
         program = list(map(int, f.read().split(',')))
 
     compteur = 0

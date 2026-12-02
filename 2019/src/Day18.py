@@ -87,7 +87,7 @@ class Maze:
 
 
 if __name__ == '__main__':
-    with open('../inputs/Day18_input.txt', 'r') as f:
+    with open('../inputs/Day18.txt', 'r') as f:
         grid = f.read().split('\n')
         grid = np.array([[c for c in row] for row in grid])
 

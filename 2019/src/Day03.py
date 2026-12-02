@@ -23,7 +23,7 @@ def find_cross(l1, l2):
 def closest_point(crosses):
 	return min(abs(a) + abs(b) for a, b in crosses)
 
-with open('../inputs/Day03_input.txt', 'r') as f:
+with open('../inputs/Day03.txt', 'r') as f:
 	lines = [draw_path(string) for string in f]
 
 crosses = find_cross(lines[0], lines[1])

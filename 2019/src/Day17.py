@@ -112,7 +112,7 @@ def commands_to_ascii(function_commands):
 
 
 if __name__ == '__main__':
-    with open('../inputs/Day17_input.txt', 'r') as f:
+    with open('../inputs/Day17.txt', 'r') as f:
         program = list(map(int, f.read().strip().split(',')))
 
     scaffold = Scaffold(program[:])

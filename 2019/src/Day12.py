@@ -91,7 +91,7 @@ def identical_state(moons):
 
 
 if __name__ == '__main__':
-	with open('../inputs/Day12_input.txt', 'r') as f:
+	with open('../inputs/Day12.txt', 'r') as f:
 		moons = f.read().strip().split('\n')
 
 	moons_1 = ["<x=-1, y=0, z=2>", "<x=2, y=-10, z=-7>", "<x=4, y=-8, z=8>", "<x=3, y=5, z=-1>"]

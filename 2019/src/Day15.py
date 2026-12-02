@@ -87,7 +87,7 @@ class Droid:
 
 
 if __name__ == '__main__':
-	with open('../inputs/Day15_input.txt', 'r') as f:
+	with open('../inputs/Day15.txt', 'r') as f:
 		program = list(map(int, f.read().strip().split(',')))
 
 	droid = Droid()

@@ -1,7 +1,7 @@
 from src.lib.intcode import Amplifier
 
 if __name__ == '__main__':
-	with open("../inputs/Day09_input.txt", "r") as f:
+	with open("../inputs/Day09.txt", "r") as f:
 		program = list(map(int, f.read().strip().split(',')))
 
 	program_1 = [109, 1, 204, -1, 1001, 100, 1, 100, 1008, 100, 16, 101, 1006, 101, 0, 99]

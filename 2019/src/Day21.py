@@ -25,7 +25,7 @@ def run_commands(commands):
 
 
 if __name__ == '__main__':
-    with open('../inputs/Day21_input.txt', 'r') as f:
+    with open('../inputs/Day21.txt', 'r') as f:
         program = list(map(int, f.read().split(',')))
 
     instructions = commands_to_ascii(["NOT A J", "NOT B T", "OR T J", "NOT C T", "OR T J", "AND D J", "WALK"])

@@ -43,7 +43,7 @@ def vaporized(grid, location, n=200):
 	return sorted(angles, reverse=True)[n-1][2:]
 
 if __name__ == '__main__':
-	with open('../inputs/Day10_input.txt', 'r') as f:
+	with open('../inputs/Day10.txt', 'r') as f:
 		grid = np.array([[c for c in line] for line in f.read().strip().split('\n')])
 
 	grid_1 = np.array(list('.#..#.....#####....#...##')).reshape(5, 5)

@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 import numpy as np
 
-with open('../inputs/Day08_input.txt', 'r') as f:
+with open('../inputs/Day08.txt', 'r') as f:
 	image = f.read().strip()
 
 n = 25 * 6

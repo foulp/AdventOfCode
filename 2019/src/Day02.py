@@ -1,4 +1,4 @@
-with open("../inputs/Day02_input.txt", "r") as f:
+with open("../inputs/Day02.txt", "r") as f:
 	intcode_txt = f.read()
 
 intcode = list(map(int, intcode_txt.split(',')))

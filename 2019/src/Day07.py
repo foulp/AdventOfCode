@@ -19,7 +19,7 @@ def find_max_thruster(programme, range_iter=range(5), first_input=0, feedback=Fa
 
 
 if __name__ == '__main__':
-	with open('../inputs/Day07_input.txt', 'r') as f:
+	with open('../inputs/Day07.txt', 'r') as f:
 		program = f.read().strip()
 
 	program_1 = [3, 15, 3, 16, 1002, 16, 10, 16, 1, 16, 15, 15, 4, 15, 99, 0, 0]

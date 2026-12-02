@@ -37,7 +37,7 @@ class Shuffle:
 
 
 if __name__ == '__main__':
-    with open('../inputs/Day22_input.txt', 'r') as f:
+    with open('../inputs/Day22.txt', 'r') as f:
         commands_list = f.read().split('\n')
 
     deck_size = 10007

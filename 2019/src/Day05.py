@@ -1,7 +1,7 @@
 from src.lib.intcode import opcode_plus
 
 if __name__ == '__main__':
-	with open("../inputs/Day05_input.txt", "r") as f:
+	with open("../inputs/Day05.txt", "r") as f:
 		intcode_txt = f.read()
 
 	program = list(map(int, intcode_txt.split(',')))

@@ -1,4 +1,4 @@
-with open('../inputs/Day06_input.txt', 'r') as f:
+with open('../inputs/Day06.txt', 'r') as f:
 	orbits = f.read().split('\n')
 
 planets = {}

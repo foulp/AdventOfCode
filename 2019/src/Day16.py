@@ -35,7 +35,7 @@ def fft_v2(inputs_list, n_phases):
 
 
 if __name__ == '__main__':
-	with open('../inputs/Day16_input.txt', 'r') as f:
+	with open('../inputs/Day16.txt', 'r') as f:
 		n = f.read().strip()
 
 	assert fft([1, 2, 3, 4, 5, 6, 7, 8], 4) == '01029498'
